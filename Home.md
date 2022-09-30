@@ -1,5 +1,3 @@
-Welcome to the datawarehouse-architectuur wiki!
-
 Welkom op de architectuurontwikkelen wiki!
 
 # Inleiding
